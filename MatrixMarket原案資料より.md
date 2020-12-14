@@ -1,6 +1,16 @@
 # Matrix Market交換形式: 原案
 
+Ronald F. Boisvert, Roldan Pozo and Karin A. Remington
+
+Applied and Computational Mathematics Division
+
+アメリカ国立標準技術研究所
+
+Gaithersburg, MD 20899 USA.
+
 ## 概要
+
+基本的なASCII文字による、行列のデータ交換形式を提案する。実数・複素数・整数による密行列および疎行列のデータ形式の明確な定義をおこなう。また、対称行列・歪対称行列・エルミート行列といったケースでは特殊な記述形式を定義する。疎行列の表現には座標による格納形式を用いる。ファイル全体の構成は将来的にその他の特殊な行列形式や行列以外の対象も表現できるように設計する。
 
 ## 目次
 
